@@ -8,6 +8,17 @@
 }
 
 body {
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.card {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: 0.5s;
+}
+
+body {
     background-color: #f0f2f5;
     color: #333;
     font-family: Arial, sans-serif;
