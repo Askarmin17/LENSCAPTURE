@@ -2,162 +2,173 @@
    1. BASIC RESET & GLOBAL STYLES (BOX MODEL)
    ============================================================ */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 .card {
-    opacity: 0;
-    transform: translateY(50px);
-    transition: 0.5s;
+  opacity: 1;
+  transform: translateY(0);
+  transition: 0.5s;
 }
 
 body {
-    background-color: #f0f2f5;
-    color: #333;
-    font-family: Arial, sans-serif;
-    line-height: 1.5;
-    opacity: 0;
-    transition: 0.5s;
+  background-color: #f0f2f5;
+  color: #333;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  opacity: 1;
+  transition: 0.5s;
 }
 
 /* ============================================================
    2. NAVIGATION HEADER (FLEXBOX)
    ============================================================ */
 header {
-    background: #111;
-    color: #fff;
-    padding: 15px 5%;
+  background: #111;
+  color: #fff;
+  padding: 15px 5%;
 }
 
 nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .logo {
-    font-size: 24px;
-    font-weight: bold;
-    color: #ff4d4d;
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff4d4d;
 }
 
 nav ul {
-    display: flex;
-    list-style: none;
+  display: flex;
+  list-style: none;
 }
 
 nav ul li {
-    margin-left: 20px;
+  margin-left: 20px;
 }
 
 nav ul li a {
-    color: #fff;
-    text-decoration: none;
+  color: #fff;
+  text-decoration: none;
 }
 
 nav ul li a:hover {
-   color:#cc0000;
+  color: #cc0000;
 }
 
 /* ============================================================
    3. HERO SECTION & MAIN CONTAINER
    ============================================================ */
 .hero {
-    background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)), url('download.jpg') center/cover no-repeat #333;
-    color: #fff;
-    padding: 60px 20px;
-    text-align: center;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("download.jpg") center/cover no-repeat #333;
+  color: #fff;
+  padding: 60px 20px;
+  text-align: center;
 }
 
 .container {
-    width: 90%;
-    max-width: 1100px;
-    margin: 30px auto;
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
 }
 
 /* ============================================================
    4. LAYOUT UTAMA (CSS GRID)
    ============================================================ */
-.grid-layout, .photo-services-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 20px;
+.grid-layout,
+.photo-services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
 }
 
 /* ============================================================
    5. KOMPONEN KARTU / CARD (BOX MODEL & IMAGE FIX)
    ============================================================ */
-.card, .service-card {
-    background: #fff;
-    border: 1px solid #ccc;
-    padding: 15px;
-    border-radius: 8px;
-    display: flex;
-    flex-direction: column;
+.card,
+.service-card {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
 }
 
-.card img, .service-img {
-    width: 100%;
-    height: auto;           /* Gambar tidak gepeng */
-    max-height: 200px;      /* Batas tinggi agar kartu seragam */
-    object-fit: contain;    /* Gambar utuh tidak terpotong */
-    background-color: #f9f9f9;
-    margin-bottom: 15px;
+.card img,
+.service-img {
+  width: 100%;
+  height: auto; /* Gambar tidak gepeng */
+  max-height: 200px; /* Batas tinggi agar kartu seragam */
+  object-fit: contain; /* Gambar utuh tidak terpotong */
+  background-color: #f9f9f9;
+  margin-bottom: 15px;
 }
 
 /* ============================================================
    6. LIST SPESIFIKASI (PENYEMPURNAAN LIST)
    Bagian ini merapikan list agar rata kiri dan memiliki ikon.
    ============================================================ */
-.specs-list, .service-features {
-    list-style: none;
-    text-align: left;       /* List rata kiri agar rapi */
-    margin: 15px 0;
-    padding: 0;
+.specs-list,
+.service-features {
+  list-style: none;
+  text-align: left; /* List rata kiri agar rapi */
+  margin: 15px 0;
+  padding: 0;
 }
 
-.specs-list li, .service-features li {
-    font-size: 13px;
-    margin-bottom: 6px;
-    padding-left: 20px;
-    position: relative;
-    color: #555;
+.specs-list li,
+.service-features li {
+  font-size: 13px;
+  margin-bottom: 6px;
+  padding-left: 20px;
+  position: relative;
+  color: #555;
 }
 
 /* Menambahkan simbol centang sebagai pengganti bullet standar */
-.specs-list li::before, .service-features li::before {
-    content: "✓";
-    position: absolute;
-    left: 0;
-    color: #ff4d4d;
-    font-weight: bold;
+.specs-list li::before,
+.service-features li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #ff4d4d;
+  font-weight: bold;
 }
 
 .price-tag {
-    font-weight: bold;
-    margin: 10px 0;
-    color: #111;
-    text-align: center;     /* Harga tetap di tengah */
+  font-weight: bold;
+  margin: 10px 0;
+  color: #111;
+  text-align: center; /* Harga tetap di tengah */
 }
 
 /* ============================================================
    7. TOMBOL & FOOTER
    ============================================================ */
-.btn-book, .btn-buy, .btn {
-    background: #ff4d4d;
-    color: #fff;
-    padding: 10px;
-    text-align: center;
-    text-decoration: none;
-    border: none;
-    display: block;
-    cursor: pointer;
-    margin-top: auto;       /* Tombol selalu di bawah kartu */
+.btn-book,
+.btn-buy,
+.btn {
+  background: #ff4d4d;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  display: block;
+  cursor: pointer;
+  margin-top: auto; /* Tombol selalu di bawah kartu */
 }
 
-.btn-book:hover, .btn-buy:hover, .btn:hover {
-    background: #cc0000;
+.btn-book:hover,
+.btn-buy:hover,
+.btn:hover {
+  background: #cc0000;
 }
-
